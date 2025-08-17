@@ -1,0 +1,99 @@
+<div class="container mt-4">
+  <h2 class="text-primary">Train Management</h2>
+  <navbar></navbar>
+  <!-- 🔍 Filter -->
+  <div class="row my-3">
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.trainNumber"
+        placeholder="Train Number"
+      />
+    </div>
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.origin"
+        placeholder="Origin"
+      />
+    </div>
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.destination"
+        placeholder="Destination"
+      />
+    </div>
+    <div class="col-md-3">
+      <input type="date" class="form-control" [(ngModel)]="search.date" />
+    </div>
+    <div class="col-md-3 text-end">
+      <button class="btn btn-outline-primary mt-2" (click)="downloadPDF()">
+        <i class="bi bi-file-earmark-pdf"></i> Download PDF
+      </button>
+    </div>
+  </div>
+
+  <!-- 📋 Table -->
+  <table class="table table-bordered table-hover">
+    <thead class="table-light">
+      <tr>
+        <th>Train No</th>
+        <th>Train Name</th>
+        <th>Route</th>
+        <th>Stations</th>
+        <th>Time</th>
+        <th>Date</th>
+        <th>Classes</th>
+        <th>Status</th>
+        <th>Amenities</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let train of filteredTrains">
+        <td>{{ train.trainNumber }}</td>
+        <td>{{ train.trainName }}</td>
+        <td>{{ train.origin }} → {{ train.destination }}</td>
+        <td>{{ train.originStation }} → {{ train.destinationStation }}</td>
+        <td>{{ train.departureTime }} → {{ train.arrivalTime }}</td>
+        <td>{{ train.date }}</td>
+        <td>
+          <div *ngFor="let classKey of train.classes | keyvalue">
+            {{ classKey.key }} - {{ $any(classKey.value).seatsAvailable }} seats
+            - ₹{{ $any(classKey.value).price }}
+          </div>
+        </td>
+        <td>
+          <span
+            [class.text-success]="train.status === 'Available'"
+            [class.text-danger]="train.status !== 'Available'"
+          >
+            {{ train.status }}
+          </span>
+        </td>
+        <td>{{ train.amenities.join(", ") }}</td>
+        <td>
+          <button
+            class="btn btn-sm btn-warning me-2"
+            (click)="editTrain(train)"
+          >
+            Edit
+          </button>
+          <button class="btn btn-sm btn-info" (click)="viewPassengers(train)">
+            View Passengers
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ✅ Component-based Edit Modal -->
+<app-edit-train
+  *ngIf="selectedTrain"
+  [train]="selectedTrain"
+  (save)="updateTrain($event)"
+  (cancel)="onEditCancel()"
+></app-edit-train>
+

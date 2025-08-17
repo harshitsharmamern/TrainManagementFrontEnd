@@ -1,0 +1,142 @@
+body {
+  background-color: #f5f9ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #0b3d91;
+  margin-bottom: 30px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.complaints-list {
+  flex: 1;
+  min-width: 350px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  animation: fadeInLeft 0.4s ease;
+}
+
+.complaint-card {
+  background-color: #f9f9f9;
+  border-left: 5px solid transparent;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.complaint-card:hover {
+  background-color: #eef6ff;
+  border-left: 5px solid #0b3d91;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: white;
+}
+
+.status-pending {
+  background-color: #ffc107;
+}
+
+.status-inprogress {
+  background-color: #17a2b8;
+}
+
+.status-resolved {
+  background-color: #28a745;
+}
+
+.status-escalated {
+  background-color: #dc3545;
+}
+
+.details-panel {
+  flex: 2;
+  min-width: 400px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  animation: fadeInRight 0.4s ease;
+}
+
+.details-panel h4 {
+  font-weight: 600;
+  color: #0b3d91;
+  margin-bottom: 15px;
+}
+
+.form-select {
+  max-width: 250px;
+  margin-top: 5px;
+}
+
+textarea, input {
+  border-radius: 6px;
+}
+
+.actions-log {
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.action-entry {
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.btn-add-action {
+  min-width: 100px;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}

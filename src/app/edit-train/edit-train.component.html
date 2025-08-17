@@ -1,0 +1,152 @@
+<!-- Backdrop -->
+<div
+  class="modal fade show d-block"
+  tabindex="-1"
+  style="background: rgba(0, 0, 0, 0.5)"
+>
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content shadow-lg rounded">
+      <!-- Header -->
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Edit Train - {{ trainCopy.trainName }}</h5>
+        <button
+          type="button"
+          class="btn-close"
+          (click)="onCancel()"
+          aria-label="Close"
+        ></button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form #form="ngForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Train Number (read-only)</label>
+              <input
+                class="form-control"
+                [ngModel]="trainCopy.trainNumber"
+                disabled
+                name="trainNumber"
+              />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Train Name</label>
+              <input
+                class="form-control"
+                [(ngModel)]="trainCopy.trainName"
+                name="trainName"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Origin</label>
+              <input
+                class="form-control"
+                [(ngModel)]="trainCopy.origin"
+                name="origin"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Destination</label>
+              <input
+                class="form-control"
+                [(ngModel)]="trainCopy.destination"
+                name="destination"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Departure Time</label>
+              <input
+                type="time"
+                class="form-control"
+                [(ngModel)]="trainCopy.departureTime"
+                name="departureTime"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Arrival Time</label>
+              <input
+                type="time"
+                class="form-control"
+                [(ngModel)]="trainCopy.arrivalTime"
+                name="arrivalTime"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label">Date</label>
+              <input
+                type="date"
+                class="form-control"
+                [(ngModel)]="trainCopy.date"
+                name="date"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Status</label>
+              <select
+                class="form-select"
+                [(ngModel)]="trainCopy.status"
+                name="status"
+                required
+              >
+                <option value="Available">Available</option>
+                <option value="Not Available">Not Available</option>
+              </select>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <!-- Normal Footer -->
+        <ng-container *ngIf="!showConfirmPreview">
+          <button class="btn btn-secondary" (click)="onCancel()">Cancel</button>
+          <button
+            class="btn btn-success"
+            [disabled]="form.invalid"
+            (click)="onSave()"
+          >
+            Save
+          </button>
+        </ng-container>
+        <!-- Preview Section -->
+        <div *ngIf="showConfirmPreview" class="alert alert-warning mt-3">
+          <h5>🚦 Confirm the Following Updates</h5>
+          <ul class="mb-0">
+            <li><strong>Train No:</strong> {{ trainCopy.trainNumber }}</li>
+            <li><strong>Name:</strong> {{ trainCopy.trainName }}</li>
+            <li>
+              <strong>Route:</strong> {{ trainCopy.origin }} →
+              {{ trainCopy.destination }}
+            </li>
+            <li>
+              <strong>Time:</strong> {{ trainCopy.departureTime }} →
+              {{ trainCopy.arrivalTime }}
+            </li>
+            <li><strong>Date:</strong> {{ trainCopy.date }}</li>
+            <li><strong>Status:</strong> {{ trainCopy.status }}</li>
+          </ul>
+        </div>
+        <!-- Preview Footer -->
+        <ng-container *ngIf="showConfirmPreview">
+          <button class="btn btn-outline-secondary" (click)="cancelPreview()">
+            Back
+          </button>
+          <button class="btn btn-success" (click)="confirmSave()">
+            ✅ Confirm
+          </button>
+        </ng-container>
+      </div>
+    </div>
+  </div>
+</div>
+

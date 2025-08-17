@@ -1,0 +1,130 @@
+<div class="container mt-4">
+  <h2>Book Train Ticket</h2>
+
+  <!-- Train Summary -->
+  <div class="card p-3 mb-4 bg-light">
+    <h5>{{ trainInfo.trainName }} ({{ trainInfo.trainNumber }})</h5>
+    <p>
+      <strong>Route:</strong> {{ trainInfo.originStation }} ({{ trainInfo.origin }}) 
+      <span style="font-size: 1.2rem;">→</span> 
+      {{ trainInfo.destinationStation }} ({{ trainInfo.destination }})<br />
+      <strong>Time:</strong> {{ trainInfo.departureTime }} → {{ trainInfo.arrivalTime }}
+    </p>
+
+    <!-- Class-wise Price Display -->
+    <div class="mt-2">
+      <strong>Class Prices:</strong>
+      <span *ngIf="trainInfo.classes?.AC" class="badge bg-primary me-2">AC: ₹{{ trainInfo.classes.AC.price }}</span>
+      <span *ngIf="trainInfo.classes?.Sleeper" class="badge bg-success me-2">Sleeper: ₹{{ trainInfo.classes.Sleeper.price }}</span>
+      <span *ngIf="trainInfo.classes?.General" class="badge bg-warning">General: ₹{{ trainInfo.classes.General.price }}</span>
+    </div>
+  </div>
+
+  <form [formGroup]="bookingForm" (ngSubmit)="allocateSeats()">
+    <!-- Selection Inputs -->
+    <div class="row mb-3">
+      <div class="col-md-4">
+        <label>Travel Class</label>
+        <select formControlName="travelClass" class="form-control">
+          <option value="">Select Class</option>
+          <option value="Sleeper">Sleeper</option>
+          <option value="AC">AC</option>
+          <option value="General">General</option>
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label>Travel Date</label>
+        <input type="date" formControlName="travelDate" class="form-control" />
+        <div class="text-danger" *ngIf="bookingForm.get('travelDate')?.errors?.['pastDate']">
+          Date must be today or later
+        </div>
+        <div class="text-danger" *ngIf="bookingForm.get('travelDate')?.errors?.['futureDate']">
+          You can't book more than 3 months in advance
+        </div>
+      </div>
+      <div class="col-md-4">
+        <label>Number of Seats</label>
+        <input type="number" formControlName="numberOfSeats" class="form-control" [max]="getMaxAvailableSeats()" />
+        <small class="text-muted">Maximum Available: {{ getMaxAvailableSeats() }}</small>
+      </div>
+    </div>
+
+    <!-- Passenger Forms -->
+    <div formArrayName="passengers">
+      <div *ngFor="let passenger of passengers.controls; let i = index" [formGroupName]="i" class="card mb-3 p-3 border passenger-card">
+        <h5>Passenger {{ i + 1 }}</h5>
+        <div class="row">
+          <div class="col-md-3">
+            <label>First Name</label>
+            <input type="text" formControlName="firstName" class="form-control" placeholder="Enter first name" />
+          </div>
+          <div class="col-md-3">
+            <label>Middle Name (Optional)</label>
+            <input type="text" formControlName="middleName" class="form-control" placeholder="Enter middle name" />
+          </div>
+          <div class="col-md-3">
+            <label>Last Name</label>
+            <input type="text" formControlName="lastName" class="form-control" placeholder="Enter last name" />
+          </div>
+          <div class="col-md-2">
+            <label>Age</label>
+            <input type="number" formControlName="age" class="form-control" placeholder="Age" />
+          </div>
+          <div class="col-md-3">
+            <label>Gender</label>
+            <select formControlName="gender" class="form-control">
+              <option value="">Select Gender</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="col-md-2">
+            <label>ID Type</label>
+            <select formControlName="idType" class="form-control" (change)="validateIdNumber(i)">
+              <option value="">Select ID</option>
+              <option value="Aadhar">Aadhar</option>
+              <option value="PAN">PAN</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label>ID Number</label>
+            <input type="text" formControlName="idNumber" class="form-control" (input)="validateIdNumber(i)" placeholder="Enter ID number" />
+            <div *ngIf="passenger.get('idNumber')?.errors?.['invalid']" class="text-danger">
+              Invalid {{ passenger.get('idType')?.value }} Number
+            </div>
+          </div>
+
+          <div class="col-md-3 mt-3" *ngIf="seatNumbers.length > i">
+            <label>Seat Number</label>
+            <input class="form-control bg-success text-white" [value]="seatNumbers[i]" readonly />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Price & Seat Summary -->
+    <div class="mt-3 alert alert-info" *ngIf="totalPrice > 0">
+      <strong>Total Price:</strong> ₹{{ totalPrice }}
+    </div>
+    <div *ngIf="seatNumbers.length > 0" class="alert alert-success mt-2">
+      <strong>Seats Allocated:</strong> {{ seatNumbers.join(', ') }}
+    </div>
+
+    <!-- Buttons -->
+    <div class="text-end mt-3">
+      <button type="submit" class="btn btn-primary me-2" [disabled]="!bookingForm.valid">
+        Allocate Seats
+      </button>
+      <button class="btn btn-secondary me-2" type="button" (click)="cancel()">
+        Cancel
+      </button>
+      <button class="btn btn-danger me-2" type="button" (click)="back()">
+        Back
+      </button>
+      <button class="btn btn-success" type="button" (click)="bookTickets()" [disabled]="!bookingConfirmed">
+        Proceed to Payment
+      </button>
+    </div>
+  </form>
+</div>

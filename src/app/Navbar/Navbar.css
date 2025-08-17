@@ -1,0 +1,17 @@
+.admin-label {
+  color: white;
+  font-weight: bold;
+  margin-right: 5px; /* adds a little spacing before "User Profile" */
+}
+
+.admin-text {
+  color: white;
+  font-weight: bold;
+  margin-right: 5px;
+}
+.profile-link {
+  color: inherit; /* keep the link color */
+  text-decoration: none; /* optional, removes underline */
+  display: flex; /* ensures proper alignment */
+  align-items: center;
+}

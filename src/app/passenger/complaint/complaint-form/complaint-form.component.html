@@ -1,0 +1,70 @@
+
+<h2 style=" color:#2874f0; font-size: 2rem; margin-top: 50px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-weight: 300px;">Complaint</h2>
+<div style="display: flex; justify-content: center; align-items: center;">
+<form [formGroup]="complaintForm" (ngSubmit)="onSubmit()">
+  <label>Category:</label>
+  <select formControlName="category">
+    <option value="">-- Select Category --</option>
+    <option value="train issue">Train Issue</option>
+    <option value="reservation process issue">Reservation Process Issue</option>
+    <option value="payment issue">Payment Issue</option>
+    <option value="ticket generation issue">Ticket Generation Issue</option>
+  </select>
+  <div *ngIf="complaintForm.get('category')?.touched && complaintForm.get('category')?.invalid">
+    <small>Please select a category.</small>
+  </div>
+
+  <label>Reservation ID:</label>
+  <input type="text" formControlName="reservationId">
+  <div *ngIf="complaintForm.get('reservationId')?.touched && complaintForm.get('reservationId')?.invalid">
+    <small>Reservation ID is required.</small>
+  </div>
+
+  <label>Title:</label>
+  <input type="text" formControlName="title">
+  <div *ngIf="complaintForm.get('title')?.touched && complaintForm.get('title')?.invalid">
+    <small *ngIf="complaintForm.get('title')?.errors?.['required']">Title is required.</small>
+    <small *ngIf="complaintForm.get('title')?.errors?.['minlength']">Minimum 10 characters required.</small>
+    <small *ngIf="complaintForm.get('title')?.errors?.['maxlength']">Maximum 100 characters allowed.</small>
+  </div>
+
+  <label>Description:</label>
+  <textarea formControlName="description"></textarea>
+  <div *ngIf="complaintForm.get('description')?.touched && complaintForm.get('description')?.invalid">
+    <small *ngIf="complaintForm.get('description')?.errors?.['required']">Description is required.</small>
+    <small *ngIf="complaintForm.get('description')?.errors?.['minlength']">Minimum 20 characters required.</small>
+    <small *ngIf="complaintForm.get('description')?.errors?.['maxlength']">Maximum 500 characters allowed.</small>
+  </div>
+
+  <label>Preference:</label>
+  <div class="radio-group">
+    <label><input type="radio" formControlName="preference" value="call"> Call</label>
+    <label><input type="radio" formControlName="preference" value="email"> Email</label>
+  </div>
+  <div *ngIf="complaintForm.get('preference')?.touched && complaintForm.get('preference')?.invalid">
+    <small>Please select a preference.</small>
+  </div>
+  <br>
+  <button type="submit" >Submit</button> 
+  <button type="button" (click)="clearForm()" style="margin-left: 10px;">Clear</button>
+  <button type="button" (click)="viewComplaints()" style="margin-left: 10px;">View Complaints</button>
+</form>
+
+<div *ngIf="showComplaints">
+  <br>
+  <br>
+  <br>
+  <h3>Submitted Complaints</h3>
+  <div *ngIf="complaints.length === 0">No complaints found.</div>
+  <ul *ngIf="complaints.length > 0">
+    <li *ngFor="let c of complaints; let i = index">
+      <strong>ID:</strong> {{c.id}} |
+      <strong>Title:</strong> {{c.title}} |
+      <strong>Category:</strong> {{c.category}} |
+      <button (click)="editComplaint(i)">Edit</button>
+    </li>
+  </ul>
+</div>
+</div>
+
+

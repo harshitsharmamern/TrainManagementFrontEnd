@@ -1,0 +1,62 @@
+<div class="container mt-5">
+  <h2>Staff Complaint Dashboard</h2>
+
+  <div class="row">
+    <!-- Complaint List -->
+    <div class="complaints-list">
+      <div *ngFor="let comp of complaints" class="complaint-card" (click)="selectComplaint(comp)">
+        <div><strong>ID:</strong> {{ comp.id }}</div>
+        <div><strong>Category:</strong> {{ comp.category }}</div>
+        <span
+          class="status-badge"
+          [ngClass]="{
+            'status-pending': comp.status === 'Pending',
+            'status-inprogress': comp.status === 'In Progress',
+            'status-resolved': comp.status === 'Resolved',
+            'status-escalated': comp.status === 'Escalated'
+          }"
+        >
+          {{ comp.status }}
+        </span>
+      </div>
+    </div>
+
+    <!-- Complaint Details -->
+    <div class="details-panel" *ngIf="selectedComplaint">
+      <h4>Complaint Details</h4>
+      <p><strong>Passenger:</strong> {{ selectedComplaint.passengerName }}</p>
+      <p><strong>Date:</strong> {{ selectedComplaint.date }}</p>
+      <p><strong>Category:</strong> {{ selectedComplaint.category }}</p>
+
+      <p>
+        <strong>Status:</strong>
+        <select class="form-select" [(ngModel)]="selectedComplaint.status">
+          <option *ngFor="let status of statusOptions" [value]="status">{{ status }}</option>
+        </select>
+      </p>
+
+      <p><strong>Priority:</strong> {{ selectedComplaint.priority }}</p>
+      <p><strong>Description:</strong> {{ selectedComplaint.description }}</p>
+
+      <hr />
+
+      <h5>Action Log</h5>
+      <div class="actions-log">
+        <div *ngFor="let action of selectedComplaint.actions" class="action-entry">
+          <strong>{{ action.timestamp }}</strong><br />
+          {{ action.text }}
+        </div>
+      </div>
+
+      <div class="d-flex gap-2 align-items-start">
+        <input
+          type="text"
+          class="form-control"
+          [(ngModel)]="newAction"
+          placeholder="Log your action..."
+        />
+        <button class="btn btn-outline-primary btn-add-action" (click)="addAction()">Add</button>
+      </div>
+    </div>
+  </div>
+</div>

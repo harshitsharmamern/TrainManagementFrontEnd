@@ -1,0 +1,188 @@
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------------------- */
+/* 🧭 Header Styles */
+/* ---------------------- */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* ---------------------- */
+/* 🔍 Input Fields */
+/* ---------------------- */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.row .form-control {
+    flex: 1 1 200px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: border-color 0.3s;
+}
+
+.row .form-control:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* ---------------------- */
+/* 📋 Table Styles */
+/* ---------------------- */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.table th,
+.table td {
+    text-align: left;
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.table tbody tr:hover {
+    background-color: #eef6ff;
+}
+
+/* Highlight Availability Status */
+.text-success {
+    color: green;
+    font-weight: 600;
+}
+
+.text-danger {
+    color: red;
+    font-weight: 600;
+}
+
+/* ---------------------- */
+/* 🔘 Button Styles */
+/* ---------------------- */
+.btn {
+    padding: 6px 14px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+.btn-info:hover {
+    background-color: #117a8b;
+}
+
+/* ---------------------- */
+/* 📱 Responsive */
+/* ---------------------- */
+@media (max-width: 768px) {
+    .table thead {
+        display: none;
+    }
+
+    .table,
+    .table tbody,
+    .table tr,
+    .table td {
+        display: block;
+        width: 100%;
+    }
+
+    .table tr {
+        margin-bottom: 15px;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    .table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        top: 12px;
+        font-weight: bold;
+        text-transform: capitalize;
+        color: #333;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
+
+/* ---------------------- */
+/* Edit Modal Styling */
+.modal-header {
+    padding: 12px 20px;
+}
+
+.modal-body {
+    background-color: #f9f9f9;
+}
+
+.modal-footer {
+    justify-content: space-between;
+}
+
+.edit-train-form input,
+.edit-train-form select {
+    box-shadow: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+}
+
+.resolve{
+    background-color: green;
+}
+.start{
+    background-color: rgb(133, 133, 21);
+}

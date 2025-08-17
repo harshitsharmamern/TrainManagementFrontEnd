@@ -1,0 +1,10 @@
+{
+  
+  "name": 
+    {"nam" : "Pranjal Mishra"},
+  "navItems": [
+    { "label": "Book Tickets", "route": "/passenger/booktrain" },
+    { "label": "My Reservations", "route": "/passenger/myreservation" },
+    { "label": "Register Complaint", "route": "/passenger/complaint" }
+  ]
+}

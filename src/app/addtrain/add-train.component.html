@@ -1,0 +1,82 @@
+<div class="container mt-4">
+  <navbar></navbar>
+  <h2>Add Train</h2>
+  <form [formGroup]="trainForm" (ngSubmit)="onSubmit()">
+    <div class="row">
+      <div class="col-md-4">
+        <label for="id">Id</label>
+        <input class="form-control" id="id" formControlName="id" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="trainNumber">Train Number</label>
+        <input class="form-control" id="trainNumber" formControlName="trainNumber" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="trainName">Train Name</label>
+        <input class="form-control" id="trainName" formControlName="trainName" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="origin">Origin</label>
+        <input class="form-control" id="origin" formControlName="origin" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="destination">Destination</label>
+        <input class="form-control" id="destination" formControlName="destination" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="originStation">Origin Station</label>
+        <input class="form-control" id="originStation" formControlName="originStation" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="destinationStation">Destination Station</label>
+        <input class="form-control" id="destinationStation" formControlName="destinationStation" type="text" />
+      </div>
+      <div class="col-md-4">
+        <label for="departureTime">Departure Time</label>
+        <input class="form-control" id="departureTime" formControlName="departureTime" type="time" />
+      </div>
+      <div class="col-md-4">
+        <label for="arrivalTime">Arrival Time</label>
+        <input class="form-control" id="arrivalTime" formControlName="arrivalTime" type="time" />
+      </div>
+      <div class="col-md-4">
+        <label for="date">Date</label>
+        <input class="form-control" id="date" formControlName="date" type="date" />
+      </div>
+      <div class="col-md-4 status-container">
+        <label for="status">Status</label>
+        <select class="form-control status-select" id="status" formControlName="status">
+          <option value="Available">Available</option>
+          <option value="Not Available">Not Available</option>
+        </select>
+      </div>
+    </div>
+
+    <hr />
+    <h4>Classes</h4>
+    <div formGroupName="classes" class="row">
+      <div class="col-md-4" *ngFor="let cls of ['AC', 'General', 'Sleeper']">
+        <div [formGroupName]="cls">
+          <h5>{{ cls }}</h5>
+          <label>Seats Available</label>
+          <input class="form-control" type="number" formControlName="seatsAvailable" />
+          <label>Price</label>
+          <input class="form-control" type="number" formControlName="price" />
+        </div>
+      </div>
+    </div>
+
+    <hr />
+    <h4>Amenities</h4>
+    <div formArrayName="amenities">
+      <div *ngFor="let amenity of amenities.controls; let i = index" class="mb-2 d-flex">
+        <input class="form-control me-2" [formControlName]="i" type="text" placeholder="Amenity name" />
+        <button class="btn btn-danger" type="button" (click)="removeAmenity(i)" *ngIf="amenities.length > 1">Remove</button>
+      </div>
+      <button class="btn btn-secondary" type="button" (click)="addAmenity()">Add Amenity</button>
+    </div>
+
+    <hr />
+    <button class="btn btn-primary mt-3" type="submit">Submit</button>
+  </form>
+</div>

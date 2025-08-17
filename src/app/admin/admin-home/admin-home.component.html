@@ -1,0 +1,50 @@
+<nav class="admin-navbar">
+    <div class="logo">Admin Dashboard</div>
+  
+    <ul class="nav-links">
+      <li class="dropdown">
+        <a>Booking Management</a>
+        <ul class="dropdown-content">
+          <li><a routerLink="/booking/list">List Trains</a></li>
+          <li><a routerLink="/booking/add">Add Train</a></li>
+          <li><a routerLink="/booking/update">Update Train</a></li>
+          <li><a routerLink="/booking/remove">Remove Train</a></li>
+          <li><a routerLink="/booking/search">Search Train</a></li>
+        </ul>
+      </li>
+  
+      <li class="dropdown">
+        <a>Reservation Management</a>
+        <ul class="dropdown-content">
+          <li><a routerLink="/reservations/view">View Reservations</a></li>
+        </ul>
+      </li>
+  
+      <li class="dropdown">
+        <a>Passenger Management</a>
+        <ul class="dropdown-content">
+          <li><a routerLink="/passengers/list">List Passengers</a></li>
+          <li><a routerLink="/passengers/add">Add Passenger</a></li>
+          <li><a routerLink="/passengers/remove">Remove Passenger</a></li>
+          <li><a routerLink="/passengers/search">Search Passenger</a></li>
+        </ul>
+      </li>
+  
+      <li><a routerLink="/reports">Complaints</a></li>
+  
+      <li class="dropdown">
+        <a>Profile</a>
+        <ul class="dropdown-content">
+          <li><a routerLink="/profile/view">Show Admin</a></li>
+          <li><a routerLink="/profile/edit">Edit Profile</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- Dashboard Content -->
+  <div class="admin-welcome">
+    <h2>Welcome, Admin 👋</h2>
+    <p>Select a section from the top menu to manage the system.</p>
+  </div>
+  

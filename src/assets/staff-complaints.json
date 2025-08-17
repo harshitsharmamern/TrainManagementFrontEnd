@@ -1,0 +1,114 @@
+
+[[
+  {
+    "id": "CMP101",
+    "passengerName": "Raj Verma",
+    "date": "2025-07-28",
+    "category": "Billing",
+    "status": "Pending",
+    "priority": "High",
+    "description": "Incorrect charges on ticket refund.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP102",
+    "passengerName": "Sana Singh",
+    "date": "2025-07-27",
+    "category": "Maintenance",
+    "status": "In Progress",
+    "priority": "Medium",
+    "description": "AC not working in compartment.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP103",
+    "passengerName": "Amit Joshi",
+    "date": "2025-07-26",
+    "category": "Cleaning",
+    "status": "Resolved",
+    "priority": "Low",
+    "description": "Restroom not cleaned in the coach.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP104",
+    "passengerName": "Pooja Yadav",
+    "date": "2025-07-25",
+    "category": "Billing",
+    "status": "Escalated",
+    "priority": "High",
+    "description": "Charged twice for one reservation.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP105",
+    "passengerName": "Neeraj Mehta",
+    "date": "2025-07-24",
+    "category": "Maintenance",
+    "status": "Pending",
+    "priority": "Medium",
+    "description": "Fan not working near seat 37C.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP106",
+    "passengerName": "Divya Kapoor",
+    "date": "2025-07-23",
+    "category": "Cleaning",
+    "status": "In Progress",
+    "priority": "Low",
+    "description": "Water spilled and not cleaned.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP107",
+    "passengerName": "Arjun Malhotra",
+    "date": "2025-07-22",
+    "category": "Billing",
+    "status": "Resolved",
+    "priority": "Medium",
+    "description": "Refund not received after cancellation.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP108",
+    "passengerName": "Ishita Rao",
+    "date": "2025-07-21",
+    "category": "Maintenance",
+    "status": "In Progress",
+    "priority": "High",
+    "description": "Train door not closing properly.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP109",
+    "passengerName": "Kunal Sharma",
+    "date": "2025-07-20",
+    "category": "Cleaning",
+    "status": "Pending",
+    "priority": "Medium",
+    "description": "Unpleasant odor near compartment D.",
+    "history": [],
+    "actions": []
+  },
+  {
+    "id": "CMP110",
+    "passengerName": "Meena Chauhan",
+    "date": "2025-07-19",
+    "category": "Billing",
+    "status": "Escalated",
+    "priority": "High",
+    "description": "Extra fee charged during online payment.",
+    "history": [],
+    "actions": []
+  }
+]
+]

@@ -1,0 +1,89 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">Train Management</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+
+        <!-- Admin -->
+      <li class="nav-item">
+      <a class="nav-link" href="/passenger/profile" routerLinkActive="active">User Profile</a>
+       <span class="admin-label" *ngIf="user.role === 'ADMIN'">Admin </span>
+
+      <!-- i want to add admin in fromt of this as if role is admin  -->
+    </li>
+    
+
+        <!-- <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="bookingDropdown" role="button" data-bs-toggle="dropdown">
+            Booking
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/booking/add">Add Train</a></li>
+            <li><a class="dropdown-item" routerLink="/booking/list">Manage Trains</a></li>
+            <li><a class="dropdown-item" routerLink="/booking/search">Search</a></li>
+          </ul>
+        </li> -->
+
+     
+        <li class="nav-item">
+          <a class="nav-link" href="passenger/booktrain" routerLinkActive="active">Book Ticket</a>
+       
+        </li>
+
+
+       <li class="nav-item" *ngIf="user?.role === 'ADMIN'">
+  <a class="nav-link" href="/booking/add" routerLinkActive="active">Add Train Details</a>
+</li>
+
+<li class="nav-item" *ngIf="user?.role === 'ADMIN'">
+  <a class="nav-link" href="/booking/list" routerLinkActive="active">Train List</a>
+</li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/reports" routerLinkActive="active">Reports</a>
+        </li>
+
+        <!-- Passenger -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="passengerDropdown" role="button" data-bs-toggle="dropdown">
+            Passenger
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/passenger/profile">Profile</a></li>
+            <li><a class="dropdown-item" routerLink="/passenger/edit">Edit Profile</a></li>
+            <li><a class="dropdown-item" routerLink="/passenger/myreservation">My Reservations</a></li>
+            <li><a class="dropdown-item" routerLink="/passenger/booktrain">Book Train</a></li>
+            <li><a class="dropdown-item" routerLink="/passenger/cancel">Cancel Reservation</a></li>
+            <li><a class="dropdown-item" routerLink="/passenger/complaint">Complaint</a></li>
+          </ul>
+        </li>
+
+        <!-- Staff -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/staff" routerLinkActive="active">Staff</a>
+        </li>
+
+        <!-- Generate Ticket -->
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/generate-ticket" routerLinkActive="active">Generate Ticket</a>
+        </li>
+    
+        <li class="nav-item" *ngIf="user?.role === 'ADMIN'">
+    <a class="nav-link" href="" routerLinkActive="active">login</a>
+  </li>
+      </ul>
+
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link btn btn-outline-light" routerLink="/passenger-registration">Register</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

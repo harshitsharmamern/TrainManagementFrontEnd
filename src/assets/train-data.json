@@ -1,0 +1,1457 @@
+{
+  "trains": [
+    {
+      "id": "1",
+      "trainNumber": "12345",
+      "trainName": "Express Line",
+      "origin": "JPGo",
+      "destination": "Mumbai",
+      "originStation": "NDLS",
+      "destinationStation": "CSTM",
+      "departureTime": "08:00",
+      "arrivalTime": "20:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1000
+        },
+        "General": {
+          "seatsAvailable": 80,
+          "price": 200
+        },
+        "Sleeper": {
+          "seatsAvailable": 50,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "2",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Mumbai Central",
+      "originStation": "NDLS",
+      "destinationStation": "MMCT",
+      "departureTime": "16:55",
+      "arrivalTime": "08:35",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 15,
+          "price": 2500
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 800
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "3",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Howrah",
+      "originStation": "NDLS",
+      "destinationStation": "HWH",
+      "departureTime": "16:55",
+      "arrivalTime": "10:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 12,
+          "price": 2200
+        },
+        "Sleeper": {
+          "seatsAvailable": 38,
+          "price": 750
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "4",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Mumbai Central",
+      "destination": "Ahmedabad",
+      "originStation": "MMCT",
+      "destinationStation": "ADI",
+      "departureTime": "06:15",
+      "arrivalTime": "14:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1200
+        },
+        "Sleeper": {
+          "seatsAvailable": 52,
+          "price": 450
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "5",
+      "trainNumber": "12309",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Bangalore",
+      "originStation": "NDLS",
+      "destinationStation": "SBC",
+      "departureTime": "20:15",
+      "arrivalTime": "06:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 10,
+          "price": 2800
+        },
+        "Sleeper": {
+          "seatsAvailable": 35,
+          "price": 900
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "6",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "New Delhi",
+      "destination": "Bhopal",
+      "originStation": "NDLS",
+      "destinationStation": "BPL",
+      "departureTime": "06:00",
+      "arrivalTime": "14:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 25,
+          "price": 1500
+        },
+        "General": {
+          "seatsAvailable": 60,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "7",
+      "trainNumber": "12345",
+      "trainName": "Garib Rath",
+      "origin": "Mumbai",
+      "destination": "Pune",
+      "originStation": "CSTM",
+      "destinationStation": "PUNE",
+      "departureTime": "07:30",
+      "arrivalTime": "10:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 30,
+          "price": 600
+        },
+        "General": {
+          "seatsAvailable": 100,
+          "price": 150
+        }
+      },
+      "amenities": [
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "8",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Kolkata",
+      "destination": "Chennai",
+      "originStation": "HWH",
+      "destinationStation": "MAS",
+      "departureTime": "22:30",
+      "arrivalTime": "06:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1800
+        },
+        "Sleeper": {
+          "seatsAvailable": 48,
+          "price": 650
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "9",
+      "trainNumber": "12301",
+      "trainName": "Sampark Kranti",
+      "origin": "New Delhi",
+      "destination": "Bhubaneswar",
+      "originStation": "NDLS",
+      "destinationStation": "BBS",
+      "departureTime": "17:45",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 2000
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 700
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "10",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Bangalore",
+      "destination": "Hyderabad",
+      "originStation": "SBC",
+      "destinationStation": "HYB",
+      "departureTime": "08:00",
+      "arrivalTime": "16:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 22,
+          "price": 1100
+        },
+        "Sleeper": {
+          "seatsAvailable": 55,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "11",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Chennai",
+      "destination": "Bangalore",
+      "originStation": "MAS",
+      "destinationStation": "SBC",
+      "departureTime": "06:00",
+      "arrivalTime": "11:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 28,
+          "price": 800
+        },
+        "General": {
+          "seatsAvailable": 70,
+          "price": 300
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "12",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Patna",
+      "originStation": "NDLS",
+      "destinationStation": "PNBE",
+      "departureTime": "19:30",
+      "arrivalTime": "07:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1600
+        },
+        "Sleeper": {
+          "seatsAvailable": 50,
+          "price": 600
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "13",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Mumbai",
+      "destination": "Nagpur",
+      "originStation": "CSTM",
+      "destinationStation": "NGP",
+      "departureTime": "21:00",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1400
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "14",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Ahmedabad",
+      "destination": "Mumbai",
+      "originStation": "ADI",
+      "destinationStation": "MMCT",
+      "departureTime": "06:30",
+      "arrivalTime": "14:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 25,
+          "price": 1200
+        },
+        "General": {
+          "seatsAvailable": 65,
+          "price": 350
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "15",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Lucknow",
+      "originStation": "NDLS",
+      "destinationStation": "LKO",
+      "departureTime": "20:15",
+      "arrivalTime": "06:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1300
+        },
+        "Sleeper": {
+          "seatsAvailable": 40,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "16",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Kolkata",
+      "destination": "Guwahati",
+      "originStation": "HWH",
+      "destinationStation": "GHY",
+      "departureTime": "23:00",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 1700
+        },
+        "Sleeper": {
+          "seatsAvailable": 38,
+          "price": 650
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "17",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Pune",
+      "destination": "Mumbai",
+      "originStation": "PUNE",
+      "destinationStation": "CSTM",
+      "departureTime": "17:30",
+      "arrivalTime": "20:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 30,
+          "price": 600
+        },
+        "General": {
+          "seatsAvailable": 80,
+          "price": 200
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "18",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Jaipur",
+      "originStation": "NDLS",
+      "destinationStation": "JP",
+      "departureTime": "16:00",
+      "arrivalTime": "22:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 24,
+          "price": 1000
+        },
+        "Sleeper": {
+          "seatsAvailable": 55,
+          "price": 450
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "19",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Chennai",
+      "destination": "Coimbatore",
+      "originStation": "MAS",
+      "destinationStation": "CBE",
+      "departureTime": "07:00",
+      "arrivalTime": "12:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 700
+        },
+        "Sleeper": {
+          "seatsAvailable": 50,
+          "price": 350
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "20",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Bangalore",
+      "destination": "Mysore",
+      "originStation": "SBC",
+      "destinationStation": "MYS",
+      "departureTime": "06:30",
+      "arrivalTime": "09:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 35,
+          "price": 500
+        },
+        "General": {
+          "seatsAvailable": 90,
+          "price": 200
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "21",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Amritsar",
+      "originStation": "NDLS",
+      "destinationStation": "ASR",
+      "departureTime": "18:30",
+      "arrivalTime": "06:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1200
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "22",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Mumbai",
+      "destination": "Goa",
+      "originStation": "CSTM",
+      "destinationStation": "MAO",
+      "departureTime": "20:00",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1600
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 700
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "23",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Hyderabad",
+      "destination": "Bangalore",
+      "originStation": "HYB",
+      "destinationStation": "SBC",
+      "departureTime": "06:00",
+      "arrivalTime": "14:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 22,
+          "price": 1100
+        },
+        "General": {
+          "seatsAvailable": 60,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "24",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Varanasi",
+      "originStation": "NDLS",
+      "destinationStation": "BSB",
+      "departureTime": "19:45",
+      "arrivalTime": "08:15",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1400
+        },
+        "Sleeper": {
+          "seatsAvailable": 48,
+          "price": 600
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "25",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Kolkata",
+      "destination": "Patna",
+      "originStation": "HWH",
+      "destinationStation": "PNBE",
+      "departureTime": "22:00",
+      "arrivalTime": "06:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 15,
+          "price": 1000
+        },
+        "Sleeper": {
+          "seatsAvailable": 40,
+          "price": 450
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "26",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Lucknow",
+      "destination": "New Delhi",
+      "originStation": "LKO",
+      "destinationStation": "NDLS",
+      "departureTime": "06:00",
+      "arrivalTime": "15:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 28,
+          "price": 1300
+        },
+        "General": {
+          "seatsAvailable": 70,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "27",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "Mumbai",
+      "destination": "Ahmedabad",
+      "originStation": "MMCT",
+      "destinationStation": "ADI",
+      "departureTime": "20:30",
+      "arrivalTime": "08:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1200
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "28",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Bangalore",
+      "destination": "Chennai",
+      "originStation": "SBC",
+      "destinationStation": "MAS",
+      "departureTime": "21:00",
+      "arrivalTime": "06:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 800
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "29",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Jaipur",
+      "destination": "New Delhi",
+      "originStation": "JP",
+      "destinationStation": "NDLS",
+      "departureTime": "17:30",
+      "arrivalTime": "23:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 25,
+          "price": 1000
+        },
+        "General": {
+          "seatsAvailable": 65,
+          "price": 450
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "30",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Chandigarh",
+      "originStation": "NDLS",
+      "destinationStation": "CDG",
+      "departureTime": "17:00",
+      "arrivalTime": "22:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 30,
+          "price": 900
+        },
+        "Sleeper": {
+          "seatsAvailable": 60,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "31",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Chennai",
+      "destination": "Trivandrum",
+      "originStation": "MAS",
+      "destinationStation": "TVC",
+      "departureTime": "20:30",
+      "arrivalTime": "08:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 1500
+        },
+        "Sleeper": {
+          "seatsAvailable": 38,
+          "price": 650
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "32",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Amritsar",
+      "destination": "New Delhi",
+      "originStation": "ASR",
+      "destinationStation": "NDLS",
+      "departureTime": "06:30",
+      "arrivalTime": "18:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 22,
+          "price": 1200
+        },
+        "General": {
+          "seatsAvailable": 55,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "33",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "Mumbai",
+      "destination": "Pune",
+      "originStation": "CSTM",
+      "destinationStation": "PUNE",
+      "departureTime": "19:00",
+      "arrivalTime": "22:15",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 35,
+          "price": 600
+        },
+        "Sleeper": {
+          "seatsAvailable": 70,
+          "price": 250
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "34",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Varanasi",
+      "destination": "New Delhi",
+      "originStation": "BSB",
+      "destinationStation": "NDLS",
+      "departureTime": "20:00",
+      "arrivalTime": "08:15",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1400
+        },
+        "Sleeper": {
+          "seatsAvailable": 48,
+          "price": 600
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "35",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Coimbatore",
+      "destination": "Chennai",
+      "originStation": "CBE",
+      "destinationStation": "MAS",
+      "departureTime": "17:00",
+      "arrivalTime": "22:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 700
+        },
+        "General": {
+          "seatsAvailable": 50,
+          "price": 350
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "36",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Dehradun",
+      "originStation": "NDLS",
+      "destinationStation": "DDN",
+      "departureTime": "18:30",
+      "arrivalTime": "06:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1100
+        },
+        "Sleeper": {
+          "seatsAvailable": 40,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "37",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Goa",
+      "destination": "Mumbai",
+      "originStation": "MAO",
+      "destinationStation": "CSTM",
+      "departureTime": "20:30",
+      "arrivalTime": "09:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1600
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 700
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "38",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Mysore",
+      "destination": "Bangalore",
+      "originStation": "MYS",
+      "destinationStation": "SBC",
+      "departureTime": "18:00",
+      "arrivalTime": "20:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 35,
+          "price": 500
+        },
+        "General": {
+          "seatsAvailable": 90,
+          "price": 200
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "39",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "Chandigarh",
+      "destination": "New Delhi",
+      "originStation": "CDG",
+      "destinationStation": "NDLS",
+      "departureTime": "06:00",
+      "arrivalTime": "11:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 30,
+          "price": 900
+        },
+        "Sleeper": {
+          "seatsAvailable": 60,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "40",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Trivandrum",
+      "destination": "Chennai",
+      "originStation": "TVC",
+      "destinationStation": "MAS",
+      "departureTime": "20:00",
+      "arrivalTime": "07:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 1500
+        },
+        "Sleeper": {
+          "seatsAvailable": 38,
+          "price": 650
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "41",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Dehradun",
+      "destination": "New Delhi",
+      "originStation": "DDN",
+      "destinationStation": "NDLS",
+      "departureTime": "06:30",
+      "arrivalTime": "18:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 16,
+          "price": 1100
+        },
+        "General": {
+          "seatsAvailable": 40,
+          "price": 500
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "42",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Bhopal",
+      "originStation": "NDLS",
+      "destinationStation": "BPL",
+      "departureTime": "20:45",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1200
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "43",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Nagpur",
+      "destination": "Mumbai",
+      "originStation": "NGP",
+      "destinationStation": "CSTM",
+      "departureTime": "20:30",
+      "arrivalTime": "08:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 18,
+          "price": 1400
+        },
+        "Sleeper": {
+          "seatsAvailable": 45,
+          "price": 550
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "44",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "Bhopal",
+      "destination": "New Delhi",
+      "originStation": "BPL",
+      "destinationStation": "NDLS",
+      "departureTime": "06:00",
+      "arrivalTime": "17:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 25,
+          "price": 1500
+        },
+        "General": {
+          "seatsAvailable": 65,
+          "price": 400
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "45",
+      "trainNumber": "12301",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Indore",
+      "originStation": "NDLS",
+      "destinationStation": "INDB",
+      "departureTime": "19:15",
+      "arrivalTime": "08:45",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1300
+        },
+        "Sleeper": {
+          "seatsAvailable": 50,
+          "price": 600
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "46",
+      "trainNumber": "12951",
+      "trainName": "Duronto Express",
+      "origin": "Guwahati",
+      "destination": "Kolkata",
+      "originStation": "GHY",
+      "destinationStation": "HWH",
+      "departureTime": "20:00",
+      "arrivalTime": "05:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 1700
+        },
+        "Sleeper": {
+          "seatsAvailable": 38,
+          "price": 650
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "47",
+      "trainNumber": "12309",
+      "trainName": "Shatabdi Express",
+      "origin": "Indore",
+      "destination": "New Delhi",
+      "originStation": "INDB",
+      "destinationStation": "NDLS",
+      "departureTime": "06:30",
+      "arrivalTime": "20:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 20,
+          "price": 1300
+        },
+        "General": {
+          "seatsAvailable": 50,
+          "price": 600
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    },
+    {
+      "id": "48",
+      "trainNumber": "12951",
+      "trainName": "Rajdhani Express",
+      "origin": "New Delhi",
+      "destination": "Bhubaneswar",
+      "originStation": "NDLS",
+      "destinationStation": "BBS",
+      "departureTime": "17:45",
+      "arrivalTime": "08:30",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 2000
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 700
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging",
+        "AC"
+      ]
+    },
+    {
+      "id": "49",
+      "trainNumber": "12345",
+      "trainName": "Duronto Express",
+      "origin": "Bhubaneswar",
+      "destination": "New Delhi",
+      "originStation": "BBS",
+      "destinationStation": "NDLS",
+      "departureTime": "20:15",
+      "arrivalTime": "11:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 14,
+          "price": 2000
+        },
+        "Sleeper": {
+          "seatsAvailable": 42,
+          "price": 700
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "id": "50",
+      "trainNumber": "12951",
+      "trainName": "Shatabdi Express",
+      "origin": "New Delhi",
+      "destination": "Kolkata",
+      "originStation": "NDLS",
+      "destinationStation": "HWH",
+      "departureTime": "06:00",
+      "arrivalTime": "23:00",
+      "date": "2025-08-01",
+      "status": "Available",
+      "classes": {
+        "AC": {
+          "seatsAvailable": 12,
+          "price": 2200
+        },
+        "General": {
+          "seatsAvailable": 38,
+          "price": 750
+        }
+      },
+      "amenities": [
+        "WiFi",
+        "Food",
+        "Water",
+        "Charging"
+      ]
+    }
+  ]
+}

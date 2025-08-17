@@ -1,0 +1,29 @@
+<h2 style="font-size: 40px; text-transform: uppercase; color: #3388e2; ">My Reservations</h2>
+
+<div *ngFor="let res of reservations" class="card">
+  <p><strong>Passenger:</strong> {{ res.passengerName }}</p>
+  <!-- <p><strong>Travel Date:</strong> {{ res.travelDate | date:'mediumDate' }}</p> -->
+  <p><strong>Status:</strong> {{ res.status }}</p>
+  <p><strong>Amount:</strong> ₹{{ res.ticketAmount }}</p>
+
+  <button
+    *ngIf="res.status === 'Upcoming'"
+    (click)="confirmCancel(res)"
+    class="cancel-btn"
+  >
+    Cancel Reservation
+  </button>
+
+  <p *ngIf="res.status === 'Canceled'" class="canceled-msg">Reservation Canceled</p>
+  <button class="btndow" (click)="downloadTicket(res)">Download Ticket</button>
+</div>
+
+<!-- Confirmation Prompt -->
+<div *ngIf="selectedReservation" class="modal">
+  <div class="modal-content">
+    <h3>Confirm Cancellation</h3>
+    <p>{{ refundMessage }}</p>
+    <button (click)="cancelReservation()" class="yes-btn">Yes, Cancel</button>
+    <button (click)="selectedReservation = null" class="no-btn mt-2">No</button>
+  </div>
+</div>

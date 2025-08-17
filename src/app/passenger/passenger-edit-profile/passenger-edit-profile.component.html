@@ -1,0 +1,35 @@
+
+<div class="edit-container">
+  <navbar></navbar>
+  <h2>Edit Profile</h2>
+  <form [formGroup]="editForm" (ngSubmit)="onSubmit()" class="shadow p-4 bg-white rounded">
+
+    <div class="mb-3">
+      <label>Name</label>
+      <input type="text" class="form-control" formControlName="name">
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control" formControlName="email">
+    </div>
+
+    <div class="mb-3">
+      <label>Mobile Number</label>
+      <input type="text" class="form-control" formControlName="mobile">
+    </div>
+
+    <div class="mb-3">
+      <label>Address</label>
+      <textarea class="form-control" formControlName="address"></textarea>
+    </div>
+
+    <div class="d-flex justify-content-between mt-4">
+      <button type="submit" class="btn btn-primary" [disabled]="editForm.invalid">Save</button>
+      <button type="button" class="btn btn-secondary" (click)="onCancel()">Cancel</button>
+    </div>
+
+  </form>
+</div>
+
+

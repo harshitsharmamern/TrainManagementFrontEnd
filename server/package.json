@@ -1,0 +1,17 @@
+{
+  "name": "booking-api-server",
+  "version": "1.0.0",
+  "description": "Simple API server for booking management",
+  "main": "booking-api.js",
+  "scripts": {
+    "start": "node booking-api.js",
+    "dev": "nodemon booking-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

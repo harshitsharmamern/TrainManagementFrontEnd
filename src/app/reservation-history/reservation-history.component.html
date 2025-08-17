@@ -1,0 +1,51 @@
+<h2>Reservation History</h2>
+
+<div *ngIf="!upcoming.length && !past.length">
+  <p>No Reservations found. Start your Journey.</p>
+</div>
+
+<!-- Upcoming Reservations -->
+<div *ngIf="upcoming.length">
+  <h3>Upcoming Reservations</h3>
+  <div *ngFor="let res of upcoming" class="card">
+    <p><strong>ID:</strong> {{  res.id }}</p>
+    <p><strong>Payment ID:</strong> {{  res.paymentId }}</p>
+    <p><strong>Passengers:</strong>
+      &nbsp;<a href="#" (click)="togglePassengers(res.id)">[Show/Hide]</a>
+    </p>
+
+    <div *ngIf="showPassengers[res.id]">
+      <ul>
+        <li *ngFor="let p of res.passengers">
+          {{ p.name }}, {{ p.age }} yrs, {{ p.gender }} - {{ p.proof }} (Seat: {{ p.seat }})
+        </li>
+      </ul>
+    </div>
+
+    <p><strong>Train: </strong> {{  res.train.origin }} → {{ res.train.destination }}</p>
+    <p><strong>Departure: </strong> {{  res.train.departure }}</p>
+    <p><strong>Arrival: </strong> {{  res.train.arrival }}</p>
+    <p><strong>Amount: </strong> ₹{{  res.amount }}</p>
+    <p><strong>Status: </strong> {{  res.status }}</p>
+
+    <button (click)="downloadTicket(res)">Download Ticket</button>
+    <button routerLink="/passenger/cancel" (click)="cancelReservation(res)">Cancel Reservation</button>
+  </div>
+</div>
+
+<!-- Past Reservations -->
+<div *ngIf="past.length">
+  <h3>Past Reservations</h3>
+  <div *ngFor="let res of past" class="card">
+    <p><strong>ID:</strong> {{ res.id }}</p>
+    <p><strong>Payment ID:</strong> {{ res.paymentId }}</p>
+    <p><strong>Train:</strong> {{ res.train.origin }} → {{ res.train.destination }}</p>
+    <p><strong>Status:</strong> {{ res.status }}</p>
+
+    <div *ngIf="res.status === 'cancelled'">
+      <p class="canceled">This Reservation was canceled on {{ res.cancelledDate }}</p>
+    </div>
+
+    <button (click)="downloadTicket(res)">Download Invoice</button>
+  </div>
+</div>

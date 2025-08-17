@@ -1,0 +1,98 @@
+
+<div id="page" style="position:absolute; top:10%; left:10%; margin-top:50px;  margin-left:50px;">
+    <form >
+    <!-- <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;" class="flex-container"> -->
+    
+     <!-- <div> <input matInput type="number" placeholder="Reservation ID:" formControlName="reservationId"
+        style="margin-right: 10px; width: 150px;"></div>
+    
+      <div><input matInput type="text" formControlName="passengerName" placeholder="Passenger Name:"
+        style="margin-right: 10px; width: 180px;">
+    
+      <div></div><input matInput type="number" formControlName="trainNumber" placeholder="Train Number:"
+        style="margin-right: 10px; width: 150px;"></div>
+    
+     <div></div> <label style="margin-right: 10px;">
+        Reservation Status:
+        <select matNativeControl formControlName="reservationStatus" style="margin-left: 5px;">
+          <option value="">Select</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Cancelled">Cancelled</option>
+          <option value="Pending">Pending</option>
+        </select>
+      </label></div>
+    
+      <div><label style="margin-right: 10px;">
+        Reservation Date:
+        <input matInput type="date" formControlName="reservationDate" style="margin-left: 5px;">
+      </label></div>
+    
+      <div><button mat-icon-button color="primary" type="submit" style="margin-left: 10px;">
+        <mat-icon>search</mat-icon>
+      </button></div> -->
+    
+    <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+    
+      <input matInput type="number" placeholder="Reservation ID:" formControlName="reservationId"
+        style="margin-right: 10px; width: 150px;">
+    
+      <input matInput type="text" formControlName="passengerName" placeholder="Passenger Name:"
+        style="margin-right: 10px; width: 180px;">
+    
+      <input matInput type="number" formControlName="trainNumber" placeholder="Train Number:"
+        style="margin-right: 10px; width: 150px;">
+    
+      <label style="margin-right: 10px;">
+        Reservation Status:
+        <select matNativeControl formControlName="reservationStatus" style="margin-left: 5px;">
+          <option value="">Select</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Cancelled">Cancelled</option>
+          <option value="Pending">Pending</option>
+        </select>
+      </label>
+    
+      <label style="margin-right: 10px;">
+        Reservation Date:
+        <input matInput type="date" formControlName="reservationDate" style="margin-left: 5px;">
+      </label>
+    
+      <button  color="primary" type="submit" style="margin-left: 10px;">
+        search
+      </button>
+    
+    </div>
+    
+    
+    </form>
+    
+<div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Reservation ID</th>
+          <th>Passenger Name</th>
+          <th>Train Number</th>
+          <th>Train Details</th>
+          <th>Reservation Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let reservation of paginatedReservations">
+          <td>{{ reservation.reservationId }}</td>
+          <td>{{ reservation.passengerName }}</td>
+          <td>{{ reservation.trainNumber }}</td>
+          <!-- <td><button>{{ reservation.trainDetails }}</button></td> -->
+          <td><button routerLink="/booking/search/details">Details</button></td>
+          <td>{{ reservation.reservationStatus }}</td>
+        </tr>
+      </tbody>
+    </table>
+  
+    <div class="pagination-controls">
+      <button (click)="prevPage()" [disabled]="currentPage === 1">Previous</button>
+      <span>Page {{ currentPage }} of {{ totalPages }}</span>
+      <button (click)="nextPage()" [disabled]="currentPage === totalPages">Next</button>
+    </div>
+  </div>
+  

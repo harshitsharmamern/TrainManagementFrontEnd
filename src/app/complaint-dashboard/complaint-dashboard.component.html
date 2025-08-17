@@ -1,0 +1,51 @@
+
+<div class="dashboard">
+    <h2>Complaint Dashboard</h2>
+    <div class="filters">
+      <input [(ngModel)]="searchText" placeholder="Search by ID or Name" (input)="applyFilters()" />
+      <select [(ngModel)]="filterCategory" (change)="applyFilters()">
+        <option value="">All Categories</option>
+        <option value="Technical">Technical</option>
+        <option value="Billing">Billing</option>
+      </select>
+      <select [(ngModel)]="filterStatus" (change)="applyFilters()">
+        <option value="">All Statuses</option>
+        <option value="New">New</option>
+        <option value="Assigned">Assigned</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+      </select>
+      <p style="margin-top: 10px;">Start Date :</p> <input type="date" [(ngModel)]="startDate" (change)="applyFilters()" />
+      <p style="margin-top: 10px;">End Date :</p> <input type="date" [(ngModel)]="endDate" (change)="applyFilters()" />
+    </div>
+  
+    <table  class="table table-bordered table-hover">
+      <thead class="table-light">
+        <tr>
+          <th>ID</th>
+          <th>Customer</th>
+          <th>Date</th>
+          <th>Category</th>
+          <th>Status</th>
+          <th>Assigned To</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let c of filteredComplaints">
+          <td>{{ c.id }}</td>
+          <td>{{ c.customerName }}</td>
+          <td>{{ c.submissionDate }}</td>
+          <td>{{ c.category }}</td>
+          <td>{{ c.status }}</td>
+          <td>{{ c.assignedTo || 'Unassigned' }}</td>
+          <td>
+            <button (click)="assignTo(c.id, 'Staff A')">Assign</button>
+            <button class="start" (click)="updateStatus(c.id, 'In Progress')">Start</button>
+            <button class="resolve" (click)="updateStatus(c.id, 'Resolved')">Resolve</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

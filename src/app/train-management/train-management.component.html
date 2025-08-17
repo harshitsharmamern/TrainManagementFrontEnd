@@ -1,0 +1,113 @@
+
+<div class="container mt-4">
+  <navbar></navbar>
+  <router-outlet></router-outlet>
+  <div class="d-flex justify-content-center align-items-center mb-3">
+    <h2 class="text-primary">Search Train</h2>
+  </div>
+
+  <!-- 🔍 Filter -->
+  <div class="row my-3">
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.trainNumber"
+        placeholder="Train Number"
+      />
+    </div>
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.origin"
+        placeholder="Origin"
+      />
+    </div>
+    <div class="col-md-3">
+      <input
+        class="form-control"
+        [(ngModel)]="search.destination"
+        placeholder="Destination"
+      />
+    </div>
+    <div class="col-md-2">
+      <input type="date" class="form-control" [(ngModel)]="search.date" />
+    </div>
+    <div class="col-md-1">
+      <button class="btn btn-outline-secondary w-100" (click)="clearSearch()">
+        Clear
+      </button>
+    </div>
+  </div>
+
+  <!-- Loading State -->
+  <div *ngIf="isLoading" class="text-center my-4">
+    <div class="spinner-border text-primary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="mt-2">Loading train data...</p>
+  </div>
+
+  <!-- No Data State -->
+  <div *ngIf="!isLoading && filteredTrains.length === 0" class="text-center my-4">
+    <div class="alert alert-info">
+      <i class="fas fa-info-circle"></i>
+      No trains found matching your search criteria.
+      <button class="btn btn-link" (click)="clearSearch()">Clear search</button>
+    </div>
+  </div>
+
+  <!-- 📋 Table -->
+  <table *ngIf="!isLoading && filteredTrains.length > 0" class="table table-bordered table-hover">
+    <thead class="table-light">
+      <tr>
+        <th>Train No</th>
+        <th>Train Name</th>
+        <th>Route</th>
+        <th>Stations</th>
+        <th>Time</th>
+        <th>Date</th>
+        <th>Classes</th>
+        <th>Status</th>
+        <th>Amenities</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let train of filteredTrains">
+        <td>{{ train.trainNumber }}</td>
+        <td>{{ train.trainName }}</td>
+        <td>{{ train.origin }} → {{ train.destination }}</td>
+        <td>{{ train.originStation }} → {{ train.destinationStation }}</td>
+        <td>{{ train.departureTime }} → {{ train.arrivalTime }}</td>
+        <td>{{ train.date }}</td>
+        <td>
+          <div *ngFor="let classKey of train.classes | keyvalue">
+            {{ classKey.key }} - {{ $any(classKey.value).seatsAvailable }} seats
+            - ₹{{ $any(classKey.value).price }}
+          </div>
+        </td>
+        <td>
+          <span
+            [class.text-success]="train.status === 'Available'"
+            [class.text-danger]="train.status !== 'Available'"
+          >
+            {{ train.status }}
+          </span>
+        </td>
+        <td>{{ train.amenities.join(", ") }}</td>
+        <td>
+          <button class="btn btn-sm btn-success" (click)="bookNow(train)">
+            Book Now
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Results Count -->
+  <div *ngIf="!isLoading && filteredTrains.length > 0" class="mt-3">
+    <small class="text-muted">
+      Showing {{ filteredTrains.length }} of {{ trains.length }} trains
+    </small>
+  </div>
+</div>

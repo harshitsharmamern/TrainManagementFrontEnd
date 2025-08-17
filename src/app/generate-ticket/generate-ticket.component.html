@@ -1,0 +1,35 @@
+<div class="ticket-card">
+  <h2>Train E-Ticket</h2>
+  <p><b>PNR:</b> {{ pnr }}</p>
+  <p><b>Train:</b> {{ bookingData.train?.trainNumber }} - {{ bookingData.train?.trainName }}</p>
+  <p><b>From:</b> {{ bookingData.train?.origin }} ({{ bookingData.train?.originStation }})</p>
+  <p><b>To:</b> {{ bookingData.train?.destination }} ({{ bookingData.train?.destinationStation }})</p>
+  <p><b>Departure:</b> {{ bookingData.train?.departureTime }} | <b>Arrival:</b> {{ bookingData.train?.arrivalTime }}</p>
+  <p><b>Class:</b> {{ bookingData.travelClass }}</p>
+  <p><b>Travel Date:</b> {{ bookingData.travelDate }}</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Seat No.</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of bookingData.passengers; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ p.firstName }} {{ p.middleName || "" }} {{ p.lastName }}</td>
+        <td>{{ p.age }}</td>
+        <td>{{ bookingData.seatNumbers[i] || 'N/A' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><b>Payment Method:</b> {{ bookingData.paymentMethod }}</p>
+  <p><b>Payment Info:</b> {{ paymentInfo }}</p>
+  <p><b>Total Price:</b> ₹{{ totalPrice }}</p>
+
+  <button (click)="downloadTicketPDF()">Download Ticket PDF</button>
+</div>
